@@ -1,0 +1,16 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Street Network Project"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: week-8A-street-network.html
+        text: Week 8A
+
+format:
+  html:
+    theme: flatly
